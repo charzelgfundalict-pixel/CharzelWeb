@@ -1,3 +1,3 @@
 # CharzelWeb
 
-https://github.com/charzelgfundalict-pixel/CharzelWeb/blob/main/index.html
+https://github.com/charzelgfundalict-pixel/CharzelWeb/main/index.html
