@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Campus Map System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="header-left">
+      <h1>Digital Campus Map System</h1>
+      <p>Las Piñas City National Senior High School<br>Doña Josefa Campus</p>
+    </div>
+    <div class="header-right">
+      <img src="logo.png" alt="School Logo" class="school-logo">
+    </div>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <button class="active" data-page="home">Home</button>
+    <button data-page="mapPage">Campus Map</button>
+    <button data-page="aboutPage">About</button>
+  </nav>
+
+  <main>
+
+    <section id="home" class="page active">
+      <div class="hero">
+        <h2>Welcome to Our Campus!</h2>
+        <p>Find school buildings and facilities easily with our Digital Campus Map System. Explore the campus and access important location information in one place.</p>
+        <button class="btn" id="exploreBtn">Explore the Campus Map</button>
+      </div>
+
+      <h2 class="section-title">What Can You Find?</h2>
+      <div class="cards">
+        <div class="card"><h3> Campus Map</h3><p>View a sample layout of the campus and select a building.</p></div>
+        <div class="card"><h3> Search Locations</h3><p>Search for a classroom, office, or school facility.</p></div>
+        <div class="card"><h3> Facility Directory</h3><p>Read descriptions of the different campus locations.</p></div>
+      </div>
+    </section>
+
+    <section id="mapPage" class="page">
+      <h2 class="section-title">Campus Map</h2>
+      <p>Select a building on the sample map to view its description. Replace this sample layout with the actual school campus map.</p>
+      <input type="search" id="mapSearch" class="search-box" placeholder="Search for a building..." aria-label="Search buildings">
+
+      <div class="map">
+        <p class="map-note"> GREEN AREA &nbsp; | &nbsp; ▰ WALKWAY<br>Illustrative layout — not an official campus plan</p>
+        <div class="map-grid" id="mapGrid">
+          <div class="facility-card"><img src="principal.jpg" alt="Principal Office"><p>Principal Office</p></div>
+          <div class="facility-card"><img src="library.jpg" alt="Library"><p>Library</p></div>
+          <div class="facility-card"><img src="comlab.jpg" alt="Computer Lab"><p>Computer Laboratory</p></div>
+          <div class="facility-card"><img src="scilab.jpg" alt="Science Lab"><p>Science Laboratory</p></div>
+          <div class="facility-card"><img src="canteen.jpg" alt="Canteen"><p>School Canteen</p></div>
+          <div class="facility-card"><img src="cr.jpg" alt="Comfort Room"><p>Comfort Room</p></div>
+          <div class="facility-card"><img src="entrance.jpg" alt="Entrance"><p>School Entrance</p></div>
+          <div class="facility-card"><img src="hnt.jpg" alt="HNT"><p>HNT</p></div>
+          <div class="facility-card"><img src="als.jpg" alt="ALS"><p>ALS</p></div>
+        </div>
+        <div class="road">CAMPUS WALKWAY</div>
+      </div>
+
+      <div id="locationDetails" aria-live="polite"></div>
+    </section>
+
+    <section id="aboutPage" class="page">
+      <h2 class="section-title">About the Project</h2>
+      <div class="card">
+        <h3>Project Overview</h3>
+        <p>The Digital Campus Map System is a student project designed to help students, teachers, and visitors locate school buildings and facilities more easily. It presents campus location information through a simple and user-friendly website.</p>
+
+        <h3 class="subheading">General Objective</h3>
+        <p>To develop a user-friendly digital campus map website that helps users identify and locate school facilities.</p>
+
+        <h3 class="subheading">Specific Objectives</h3>
+        <ul>
+          <li>Display a visual representation of the campus.</li>
+          <li>Provide descriptions of school facilities.</li>
+          <li>Allow users to search for campus locations.</li>
+          <li>Make campus information easier to access.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Digital Campus Map System</p>
+    <p>Grade 12 ICT Project | Doña Josefa Campus</p>
+  </footer>
+
+</body>
+</html>

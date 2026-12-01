@@ -1,0 +1,65 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #f3f6fa; color: #243247; line-height: 1.6; }
+header { background: #123d70; color: #fff; padding: 20px 7%; }
+.header-content { display: flex; align-items: center; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+header h1 { font-size: 24px; }
+header p { font-size: 13px; color: #dce9f8; }
+.school-icon { font-size: 38px; }
+
+/* BINAGO: Pink -> Light Green */
+nav { background: #C8EBC8; display: flex; justify-content: center; flex-wrap: wrap; }
+nav button { background: transparent; color: #243247; border: none; padding: 15px 22px; cursor: pointer; font-size: 15px; font-weight: bold; }
+nav button:hover, nav button.active { background: #2879bd; color: #fff; }
+
+main { max-width: 1100px; margin: auto; padding: 25px 18px; }
+.page { display: none; }
+.page.active { display: block; }
+.hero { background: linear-gradient(135deg, #123d70, #2879bd); color: #fff; text-align: center; padding: 55px 20px; border-radius: 14px; }
+.hero h2 { font-size: 32px; margin-bottom: 12px; }
+.hero p { max-width: 650px; margin: auto; }
+.btn { background: #f5c542; color: #17304b; border: none; padding: 12px 20px; border-radius: 6px; margin-top: 20px; cursor: pointer; font-weight: bold; }
+.btn:hover { background: #ffdc75; }
+.section-title { margin: 25px 0 15px; color: #123d70; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; margin: 20px 0; }
+.card { background: #fff; padding: 22px; border-radius: 10px; box-shadow: 0 3px 12px #0000000d; }
+.card h3 { color: #123d70; margin-bottom: 8px; }
+.subheading { margin-top: 20px; }
+.card ul { padding-left: 22px; }
+.search-box { width: 100%; padding: 13px; margin: 15px 0; border: 1px solid #bdc9d8; border-radius: 7px; font-size: 16px; }
+.map { background: #e3eddf; border: 2px solid #b9cbb3; border-radius: 12px; padding: 20px; margin-top: 18px; overflow: hidden; }
+.map-note { text-align: center; font-size: 13px; margin-bottom: 15px; color: #52654c; }
+.map-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 10px; width: 100%; }
+.building { min-height: 105px; border: 2px solid #c5d4e5; background: #fff; border-radius: 8px; padding: 12px 5px; cursor: pointer; color: #123d70; font-weight: bold; text-align: center; }
+.building span { display: block; font-size: 28px; }
+.building:hover { background: #d9eaff; border-color: #2879bd; }
+.road { background: #c9cdd1; text-align: center; padding: 8px; margin: 12px 0; color: #374151; font-size: 12px; letter-spacing: 2px; }
+.location-card { background: #fff; border-left: 5px solid #2879bd; border-radius: 6px; padding: 16px; margin-bottom: 12px; }
+.location-card h3 { color: #123d70; }
+.small-btn { margin-top: 8px; padding: 7px 12px; background: #123d70; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+.empty { padding: 20px; background: #fff; border-radius: 8px; }
+footer { text-align: center; background: #0b2d52; color: #fff; padding: 20px; margin-top: 30px; font-size: 13px; }
+
+@media (max-width: 600px) {
+  header h1 { font-size: 20px; }
+  .hero h2 { font-size: 25px; }
+  nav button { padding: 12px; font-size: 13px; }
+  .map-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.main-header { background: #1e3a5f; color: #fff; padding: 12px 15px; display: flex; justify-content: space-between; align-items: center; }
+.header-left h1 { font-size: 16px; margin: 0; }
+.header-left p { font-size: 11px; margin: 2px 0 0 0; opacity: 0.8; }
+.school-logo { width: 50px; height: 50px; border-radius: 50%; background: #fff; object-fit: cover; border: 2px solid #fff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); }
+.facility-card { background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid #ccc; text-align: center; width: 100%; cursor: pointer; }
+.facility-card img { width: 100%; height: 90px; object-fit: cover; display: block; }
+.facility-card p { margin: 0; padding: 8px 0; font-size: 12px; font-weight: bold; color: #123d70; }
+#locationDetails { display: none !important; background: #fff; border-radius: 14px; padding: 14px; margin-top: 12px; }
+#locationDetails.show { display: block !important; }
+#locationDetails h3 { font-size: 20px; color: #0b3d5f; }
+#locationDetails p { font-size: 14px; line-height: 1.5; margin: 6px 0; }
+.detail-map-wrap { position: relative; width: 100%; max-width: 560px; aspect-ratio: 16 / 11; margin: 14px auto; border: 2px solid #222; border-radius: 12px; overflow: hidden; background: #fff; }
+.detail-map-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; display: block; }
+.detail-svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 4; pointer-events: none; }
+.detail-svg path { fill: none; stroke: #000; stroke-width: 1.8; stroke-linecap: round; }
+.map-dot { position: absolute; width: 14px; height: 14px; background: #e62e2e; border: 2px solid #fff; border-radius: 50%; transform: translate(-50%, -50%); z-index: 5; box-shadow: 0 0 0 1px #e62e2e; }
+.detail-start { position: absolute; left: 50%; bottom: 6%; transform: translateX(-50%); background: #e62e2e; color: #fff; font-size: 11px; font-weight: bold; padding: 5px 10px; border-radius: 12px; white-space: nowrap; z-index: 6; }
